@@ -1,0 +1,25 @@
+{
+  "name": "clientsphere",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ClientSphere - Enterprise CRM, Sales Pipeline and Agentic Workflow Automation Platform",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "build": "npm --workspace=backend run build && npm --workspace=frontend run build",
+    "lint": "npm --workspace=backend run lint && npm --workspace=frontend run lint",
+    "typecheck": "npm --workspace=backend run typecheck && npm --workspace=frontend run typecheck",
+    "test:backend": "npm --workspace=backend test",
+    "test:frontend": "npm --workspace=frontend test",
+    "db:migrate": "npm --workspace=backend run db:migrate",
+    "db:seed": "npm --workspace=backend run db:seed"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
